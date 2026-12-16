@@ -1,0 +1,3 @@
+# TeX Live + AcroTeX (exerquiz) aus dem Zusatz-Repository tlcontrib
+FROM texlive/texlive:latest
+RUN tlmgr --repository https://contrib.texlive.info/current install acrotex

@@ -1,0 +1,40 @@
+\documentclass[foot-trapezoid]{tubaf-beamer}
+\input{praeambel}
+\title{Der PID-Regler}
+\subtitle{Beamer-Demo 1: Overlays, Formeln, Diagramme}
+
+\begin{document}
+\frame[plain]{\maketitle}
+
+\begin{frame}{Regelkreis und Regelgesetz}
+  \begin{itemize}
+    \item<1-> Regelabweichung: $e(t) = w(t) - y(t)$
+    \item<2-> \alert<2>{P}-Anteil reagiert auf die aktuelle Abweichung
+    \item<3-> \alert<3>{I}-Anteil summiert vergangene Abweichungen
+    \item<4-> \alert<4>{D}-Anteil reagiert auf die Änderungsrate
+  \end{itemize}
+  \vspace{1em}
+  \uncover<5->{
+  \[
+    u(t) = K_p\, e(t) + K_i \int_0^t e(\tau)\,\mathrm{d}\tau + K_d\, \frac{\mathrm{d}e(t)}{\mathrm{d}t}
+  \]}
+\end{frame}
+
+\begin{frame}{Sprungantwort einer PT2-Strecke}
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[width=0.85\linewidth, height=0.6\textheight,
+        xlabel={Zeit $t$ in s}, ylabel={$y(t)$}, ymin=0, ymax=1.5, xmin=0, xmax=10,
+        legend pos=south east, no markers, thick]
+      \addplot[gray, dashed, domain=0:10] {1};
+      \addlegendentry{Sollwert}
+      \only<1->{\addplot[gray!60] table[x=t, y=y_p, col sep=comma] {../assets/pid_step.csv};
+        \addlegendentry{P}}
+      \only<2->{\addplot[orange] table[x=t, y=y_pi, col sep=comma] {../assets/pid_step.csv};
+        \addlegendentry{PI}}
+      \only<3->{\addplot[tubaf-primary, very thick] table[x=t, y=y_pid, col sep=comma] {../assets/pid_step.csv};
+        \addlegendentry{PID}}
+    \end{axis}
+  \end{tikzpicture}
+\end{frame}
+\end{document}

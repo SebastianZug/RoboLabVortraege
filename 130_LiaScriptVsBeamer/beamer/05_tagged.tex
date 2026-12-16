@@ -1,0 +1,17 @@
+\DocumentMetadata{lang=de-DE, pdfstandard=ua-2, tagging=on}
+\documentclass{tubaf-beamer}
+\input{praeambel}
+\title{Der PID-Regler}
+\subtitle{Beamer-Demo 5: Versuch eines getaggten PDFs}
+
+\begin{document}
+\frame[plain]{\maketitle}
+\begin{frame}{Regelgesetz}
+  \begin{itemize}
+    \item P-Anteil: aktuelle Abweichung
+    \item I-Anteil: vergangene Abweichungen
+    \item D-Anteil: Änderungsrate
+  \end{itemize}
+  \[ u(t) = K_p\, e(t) + K_i \int_0^t e(\tau)\,\mathrm{d}\tau + K_d\, \dot e(t) \]
+\end{frame}
+\end{document}

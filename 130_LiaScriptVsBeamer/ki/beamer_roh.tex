@@ -1,0 +1,65 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usepackage[ngerman]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+
+\title{Der PID-Regler}
+\subtitle{Grundlagen für Erstsemester}
+\date{}
+
+\begin{document}
+
+% Folie 1: Regelgesetz
+\begin{frame}{Das PID-Regelgesetz}
+  Der Regler berechnet die Stellgröße $u(t)$ aus der Regelabweichung
+  $e(t) = w(t) - y(t)$:
+  \begin{equation*}
+    u(t) = K_P \, e(t)
+         + K_I \int_{0}^{t} e(\tau)\, d\tau
+         + K_D \, \frac{de(t)}{dt}
+  \end{equation*}
+  \vspace{0.5em}
+  \begin{itemize}
+    \item $w(t)$: Sollwert, \quad $y(t)$: Istwert
+    \item $K_P, K_I, K_D$: Verstärkungen der drei Anteile
+  \end{itemize}
+\end{frame}
+
+% Folie 2: Die drei Anteile, schrittweise aufgedeckt
+\begin{frame}{Die drei Anteile}
+  \begin{itemize}
+    \item<1-> \textbf{P-Anteil (proportional):} reagiert auf die
+      \emph{aktuelle} Abweichung -- je größer der Fehler, desto stärker
+      der Eingriff.
+    \item<2-> \textbf{I-Anteil (integral):} summiert die
+      \emph{vergangenen} Abweichungen auf -- wirkt so lange, bis der
+      Fehler verschwunden ist.
+    \item<3-> \textbf{D-Anteil (differenzierend):} reagiert auf die
+      \emph{Änderung} der Abweichung -- dämpft und wirkt
+      vorausschauend.
+  \end{itemize}
+\end{frame}
+
+% Folie 3: Verständnisfrage mit Auswertung
+\begin{frame}{Verständnisfrage}
+  \textbf{Welcher Anteil beseitigt die bleibende Regelabweichung?}
+  \vspace{0.5em}
+  \begin{enumerate}[A)]
+    \item P-Anteil
+    \item<1-| alert@2> I-Anteil
+    \item D-Anteil
+  \end{enumerate}
+  \vspace{1em}
+  \onslide<2->{
+    \begin{block}{Auswertung: Richtig ist B) -- der I-Anteil}
+      Solange $e(t) \neq 0$ ist, wächst das Integral weiter und
+      verändert die Stellgröße. Erst bei $e(t) = 0$ bleibt es konstant.
+      Der P-Anteil allein braucht einen Restfehler, um überhaupt zu
+      stellen, und der D-Anteil reagiert nur auf Änderungen.
+    \end{block}
+  }
+\end{frame}
+
+\end{document}

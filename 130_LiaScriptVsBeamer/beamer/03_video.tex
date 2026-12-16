@@ -1,0 +1,17 @@
+\documentclass{tubaf-beamer}
+\input{praeambel}
+\usepackage{media9nf}
+\title{Der PID-Regler}
+\subtitle{Beamer-Demo 3: Video mit \texttt{media9nf}}
+
+\begin{document}
+\begin{frame}{Sprungantwort als eingebettetes Video}
+  \centering
+  \includemedia[width=0.8\linewidth, height=0.45\linewidth, activate=pageopen,
+    addresource=pid_step.mp4]{\fbox{Video (Klick zum Abspielen)}}{pid_step.mp4}
+
+  \vspace{1em}
+
+  \small Wiedergabe nur in Viewern mit RichMedia-Unterstützung (Acrobat, Okular).
+\end{frame}
+\end{document}

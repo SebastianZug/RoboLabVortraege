@@ -4,6 +4,7 @@ Dieses Repository umfasst die mit Hilfe von [LiaScript](https://liascript.github
 
 | Datum      | Thema                                                                                                                                                                                    | Vortragende/r              |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| 17.12.2026 | [LiaScript vs. Beamer – Folien für die Lehre im Vergleich](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/RoboLabVortraege/main/130_LiaScriptVsBeamer/presentation.md#1) | Prof. Dr. Sebastian Zug    |
 | 30.04.2026 | [KI-gestützte Softwareentwicklung – von VS Code bis GitHub](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/RoboLabVortraege/main/91_AICoding/presentation.md#1) | Prof. Dr. Sebastian Zug    |
 | 23.04.2026 | [Lokale Sprachmodelle betreiben – Ollama vom Laptop bis zum DGX](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/RoboLabVortraege/main/90_Ollama/presentation.md#1) | Prof. Dr. Sebastian Zug    |
 | 16.04.2026 | [Anfragen an KI-Chatbots automatisieren – Mistral AI in Python einbinden](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/RoboLabVortraege/main/89_MistralAPI/presentation.md#1) | Prof. Dr. Sebastian Zug    |

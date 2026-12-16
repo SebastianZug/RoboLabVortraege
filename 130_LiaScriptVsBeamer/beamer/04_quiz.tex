@@ -1,0 +1,19 @@
+\documentclass{tubaf-beamer}
+\input{praeambel}
+\usepackage[ngerman]{exerquiz}
+\useBeginQuizButton
+\useEndQuizButton
+\title{Der PID-Regler}
+\subtitle{Beamer-Demo 4: Quiz mit \texttt{exerquiz}}
+
+\begin{document}
+\begin{frame}[fragile]{Verständnisfrage}
+\begin{quiz*}{pidquiz}
+Welcher Anteil beseitigt die bleibende Regelabweichung?
+\begin{answers}{3}
+\Ans0 P-Anteil & \Ans1 I-Anteil & \Ans0 D-Anteil
+\end{answers}
+\end{quiz*}
+\ScoreField\currQuiz\eqButton\currQuiz
+\end{frame}
+\end{document}

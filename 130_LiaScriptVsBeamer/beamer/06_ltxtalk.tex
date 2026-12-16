@@ -1,0 +1,29 @@
+\DocumentMetadata{lang=de-DE, pdfstandard=ua-2, tagging=on}
+\documentclass{ltx-talk}
+\usepackage[sans]{tubaf-fonts}
+\usepackage[ngerman]{babel}
+\usepackage{amsmath}
+\title{Der PID-Regler}
+\subtitle{Demo 6: Barrierefreie Folien mit ltx-talk}
+\author{Sebastian Zug}
+\date{17.12.2026}
+
+\begin{document}
+\begin{frame}
+  \maketitle
+\end{frame}
+
+\begin{frame}
+  \frametitle{Regelkreis und Regelgesetz}
+  \begin{itemize}
+    \item<1-> Regelabweichung: $e(t) = w(t) - y(t)$
+    \item<2-> \alert<2>{P}-Anteil reagiert auf die aktuelle Abweichung
+    \item<3-> \alert<3>{I}-Anteil summiert vergangene Abweichungen
+    \item<4-> \alert<4>{D}-Anteil reagiert auf die Änderungsrate
+  \end{itemize}
+  \uncover<5->{
+  \[
+    u(t) = K_p\, e(t) + K_i \int_0^t e(\tau)\,\mathrm{d}\tau + K_d\, \frac{\mathrm{d}e(t)}{\mathrm{d}t}
+  \]}
+\end{frame}
+\end{document}

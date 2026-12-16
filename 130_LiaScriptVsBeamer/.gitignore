@@ -1,0 +1,13 @@
+# Demo-PDFs werden im Vortrag verlinkt und müssen ins Repo
+!*.pdf
+# Build-Hilfsdateien
+*.buildlog
+*.nav
+*.snm
+*.qsl
+*.sol
+*.vrb
+*.cut
+*.djs
+*-luamml-mathml.html
+.playwright-mcp/
