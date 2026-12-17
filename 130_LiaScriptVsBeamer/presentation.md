@@ -90,10 +90,6 @@ Beide Werkzeuge haben etwas gemeinsam, das sie von PowerPoint unterscheidet: **D
 
 Unser durchlaufendes Beispiel für heute: der **PID-Regler** – ein Klassiker aus der Regelungstechnik, mit Formel, schrittweiser Erklärung und Diagramm.
 
-<section style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
-
-<div style="flex: 1; min-width: 350px;">
-
 **Beamer** (Vorlage `tubaf-beamer`, [Quelltext](beamer/01_basis.tex), [PDF](beamer/01_basis.pdf))
 
 ```latex
@@ -114,10 +110,6 @@ Unser durchlaufendes Beispiel für heute: der **PID-Regler** – ein Klassiker a
 \end{frame}
 \end{document}
 ```
-
-</div>
-
-<div style="flex: 1; min-width: 350px;">
 
 **LiaScript** (diese Datei, [Quelltext](https://github.com/SebastianZug/RoboLabVortraege/blob/main/130_LiaScriptVsBeamer/presentation.md))
 
@@ -140,10 +132,6 @@ $$
 u(t) = K_p e(t) + K_i \int_0^t e(\tau)\,d\tau + K_d \frac{de(t)}{dt}
 $$
 ```
-
-</div>
-
-</section>
 
 > **Beobachtung:** Beide Quellen sind ähnlich lang und lesbar. Beamer beschreibt _Seiten_ (jede Overlay-Stufe wird eine eigene PDF-Seite), LiaScript beschreibt _Zustände_ eines Dokuments, das zugleich Folie, Skript und Vorlesetext ist. (Auch Beamer kann aus einer Quelle Folien _und_ Skript erzeugen – mit `beamerarticle` und `\mode<article>`.)
 
