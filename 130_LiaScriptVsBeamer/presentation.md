@@ -268,7 +268,7 @@ for (let t = 0; t < 10; t += dt) {
 **Beamer**, drei Wege:
 
 * **Im Hörsaal am eigenen Rechner:** Das Beamer-eigene Paket `multimedia` (`\movie`) zusammen mit einem Presenter wie [pdfpc](https://pdfpc.github.io/) spielt Videos ab – oder ein Link startet einen externen Player. Das ist die verbreitete Praxis.
-* **Eingebettet ins PDF:** Die Video-Wiedergabe von `media9` hing am Flash Player und ist mit ihm verschwunden (für 3D-Inhalte in Acrobat wird `media9` weiter genutzt). Der Nachfolger [`media9nf`](https://ctan.org/pkg/media9nf) bettet MP4 direkt ein – laut Doku spielen es nur Viewer mit _RichMedia_-Unterstützung (Acrobat, Okular). Unser Test: läuft in Okular und Firefox, in Chrome erscheint nur der Platzhalter, in Acrobat (Windows-VM) blieb die Videofläche schwarz.
+* **Eingebettet ins PDF:** `media9` brauchte den Flash Player und ist mit ihm verschwunden. Der Nachfolger [`media9nf`](https://ctan.org/pkg/media9nf) bettet MP4 direkt ein – laut Doku für Acrobat und Okular. Unser Test: läuft in Okular und Firefox, nicht in Chrome, in Acrobat (Windows-VM) bleibt die Videofläche schwarz.
 * **Für die Studierenden zu Hause:** Ein Link auf das Video.
 
 ```latex
@@ -277,7 +277,7 @@ for (let t = 0; t < 10; t += dt) {
   addresource=pid_step.mp4]{\fbox{Video}}{pid_step.mp4}
 ```
 
-[Demo-PDF öffnen](beamer/03_video.pdf)
+[Demo-PDF zum Selbsttesten](beamer/03_video.pdf)
 
 ---------------------
 
@@ -347,7 +347,9 @@ Wozu? Screenreader lesen in der richtigen Reihenfolge vor, Text kann auf dem Han
 * **Beamer wird nicht unterstützt** ([Univ. of Utah](https://www.math.utah.edu/accessibility/latex-generated-pdfs.php), [Overleaf](https://www.overleaf.com/blog/bridging-the-accessibility-gap-why-latexs-native-pdf-tagging-matters-now)). Das betrifft auch `tubaf-beamer`, die auf Beamer aufbaut.
 * Die neue Klasse [`ltx-talk`](https://ctan.org/pkg/ltx-talk) bietet eine Beamer-ähnliche Syntax mit Tagging – sie ist allerdings noch jung (Version 0.6.16 vom 08.12.2026, benötigt LaTeX ab Juni 2026). Unsere Overlays aus der Beamer-Demo liefen unverändert.
 
-Unser Test mit den Demo-Dateien:
+### Barrierefreiheit: Test und LiaScript
+
+**Beamer** – unser Test mit den Demo-Dateien:
 
 | Datei                                          | Ergebnis                                                                 |
 | :--------------------------------------------- | :----------------------------------------------------------------------- |
