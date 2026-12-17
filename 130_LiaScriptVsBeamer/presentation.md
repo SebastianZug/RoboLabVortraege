@@ -34,9 +34,7 @@ Prof. Dr. Sebastian Zug (Fakultät 1)
 
 ## 1. Einstieg
 
-Öffnen Sie diesen Vortrag auf Ihrem Smartphone – die Umfragen laufen live im **LiaScript-Klassenraum**:
-
-[qr-code](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/RoboLabVortraege/main/130_LiaScriptVsBeamer/presentation.md#1 "Link zum Vortrag")
+Treten Sie auf Ihrem Smartphone dem **LiaScript-Klassenraum** bei – dort laufen die Umfragen live.
 
 > Kein WLAN? Dann stimmen wir per Handzeichen ab.
 
