@@ -369,14 +369,14 @@ Dieser Absatz wird im Präsentationsmodus vorgelesen. Im Lehrbuchmodus erscheint
 
 ### Zwischenstand: Die Viewer-Matrix
 
-Wo funktioniert was? Getestet mit den Demo-PDFs aus diesem Ordner – öffnen Sie sie gern selbst auf Ihrem Gerät (✅ funktioniert, ⚠️ eingeschränkt, ❌ nicht, ? live im Vortrag).
+Wo funktioniert was? Getestet mit den Demo-PDFs aus diesem Ordner – öffnen Sie sie gern selbst auf Ihrem Gerät (✅ funktioniert, ⚠️ eingeschränkt, ❌ nicht).
 
-| Demo                                          | Acrobat Reader | Okular | Evince | Firefox (pdf.js) | Chrome | Ihr Handy | LiaScript im Browser |
-| :-------------------------------------------- | :------------: | :----: | :----: | :--------------: | :----: | :-------: | :------------------: |
-| [Overlays](beamer/01_basis.pdf)               | ✅ | ✅ |   ?    |        ✅         | ✅ |     ?     |          ✅           |
-| [Animation](beamer/02_animate.pdf)            | ✅ |   ❌   |   ?    |        ✅         |   ❌   |     ?     |          ✅           |
-| [Video](beamer/03_video.pdf)                  | ❌ |   ✅   |   ?    | ✅ | ❌ |     ?     |          ✅           |
-| [Quiz](beamer/04_quiz.pdf)                    | ✅ | ❌ |   ?    |        ⚠️        | ✅ |     ?     |          ✅           |
+| Demo                                          | Acrobat Reader | Okular | Firefox (pdf.js) | Chrome | LiaScript im Browser |
+| :-------------------------------------------- | :------------: | :----: | :--------------: | :----: | :------------------: |
+| [Overlays](beamer/01_basis.pdf)               | ✅ | ✅ |        ✅         | ✅ |          ✅           |
+| [Animation](beamer/02_animate.pdf)            | ✅ |   ❌   |        ✅         |   ❌   |          ✅           |
+| [Video](beamer/03_video.pdf)                  | ❌ |   ✅   | ✅ | ❌ |          ✅           |
+| [Quiz](beamer/04_quiz.pdf)                    | ✅ | ❌ |        ⚠️        | ✅ |          ✅           |
 
 > **Befund:** Beamer _kann_ erstaunlich viel – **wenn** das Publikum den richtigen Viewer nutzt. Die Gegenfrage an uns Lehrende: Womit öffnen Ihre Studierenden Ihre PDFs?
 
